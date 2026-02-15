@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="gpt.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <!-- button
+   <button id="themeToggle">🌙</button> -->
+
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <img src="IMG-20240115-WA0010.jpg" alt="circle" class="circle-img"/>
+    <h1>Hi, I'm <span>Prashant Ranjan Singh</span></h1>
+    <p>Aspiring Web Developer & Designer</p>
+    <a href="#projects" class="btn">See My Work</a>
+  </section>
+
+<!-- scripts
+<script>
+document.querySelectorAll('nav a').forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    const targetId = link.getAttribute('href');
+    document.querySelector(targetId).scrollIntoView({
+      behavior: 'smooth'
+    });
+  });
+});
+</script>
+
+<script>
+const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll("nav a");
+
+window.addEventListener("scroll", () => {
+  let current = "";
+
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 80;
+    if (pageYOffset >= sectionTop) {
+      current = section.getAttribute("id");
+    }
+  });
+
+  navLinks.forEach(a => {
+    a.classList.remove("active");
+    if (a.getAttribute("href") === "#" + current) {
+      a.classList.add("active");
+    }
+  });
+});
+</script>
+
+<script>
+const toggleBtn = document.getElementById("themeToggle");
+
+toggleBtn.addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+  toggleBtn.textContent = 
+    document.body.classList.contains("dark") ? "☀️" : "🌙";
+});
+</script> -->
+
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate developer who loves building clean and user-friendly
+      websites. Always eager to learn new technologies and improve my skills.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Project One</h3>
+      <p>A responsive portfolio website built using HTML & CSS.</p>
+      <a href="#">View Project</a>
+    </div>
+    <div class="project-card">
+      <h3>Project Two</h3>
+      <p>Landing page for a startup with modern UI design.</p>
+      <a href="#">View Project</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:prashantranjans28@gmail.com">prashantranjans28@.com</a></p>
+    <p>LinkedIn: <a href="#">linkedin.com/in/prashant-ranjan-singh2427</a></p>
+    <p>Contact: <a href="#">8083031940</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Prashant Ranajn Singh | Built with HTML & CSS</p>
+  </footer>
+</body>
+</html>
